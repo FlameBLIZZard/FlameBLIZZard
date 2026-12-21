@@ -2,8 +2,8 @@
 
 Third-year Computer Engineering student at RMD Sinhgad School of Engineering, Pune (SPPU). I build AI/ML projects end to end and measure them honestly: a test set, a baseline, and the number that moved.
 
-**Looking for:** AI/ML internships (remote or Pune), from January 2027.
-**Portfolio:** [portfolio.aditya-dev.com](https://portfolio.aditya-dev.com) · **Email:** contact@aditya-dev.com
+- **Looking for:** AI/ML internships (remote or Pune), from January 2027
+- **Portfolio:** [portfolio.aditya-dev.com](https://portfolio.aditya-dev.com) · **Email:** contact@aditya-dev.com
 
 #### Projects
 
@@ -18,8 +18,8 @@ Third-year Computer Engineering student at RMD Sinhgad School of Engineering, Pu
 
 #### Tools I use
 
-**Languages:** Python, Java, C#, JavaScript, SQL, Bash
-**ML / GenAI:** PyTorch, Hugging Face (Transformers, PEFT, TRL, Diffusers), timm, scikit-learn, LightGBM, RAG, LoRA fine-tuning, GGUF quantization
-**Tools:** Git, Linux, Docker, GitHub Actions, FastAPI, React, Next.js, PostgreSQL, MLflow, ChromaDB, Ollama, llama.cpp, ONNX Runtime, ROCm
+- **Languages:** Python, Java, C#, JavaScript, SQL, Bash
+- **ML / GenAI:** PyTorch, Hugging Face (Transformers, PEFT, TRL, Diffusers), timm, scikit-learn, LightGBM, RAG, LoRA fine-tuning, GGUF quantization
+- **Tools:** Git, Linux, Docker, GitHub Actions, FastAPI, React, Next.js, PostgreSQL, MLflow, ChromaDB, Ollama, llama.cpp, ONNX Runtime, ROCm
 
 Most of my models are trained on one consumer AMD GPU (RX 7900 XTX, ROCm).
